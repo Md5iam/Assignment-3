@@ -139,7 +139,7 @@ Reports only events with strictly more than two confirmed bookings. `WHERE b.sta
 
 ## Viva Video
 
-`<Add your publicly accessible YouTube unlisted / Google Drive video link here>`
+[EventHive Viva Video (Google Drive)](https://drive.google.com/file/d/1ERKYhRAvR-3A566dBYITS9m8h8mI0-gy/view)
 
 ---
 
